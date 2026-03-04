@@ -1,0 +1,21 @@
+# ── Caché de Python (nunca subir al repo) ────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ── Datos de usuario (privados, se generan en local) ─────────────────────────
+datos_usuario.json
+datos_usuario.tmp
+
+# ── Entornos virtuales ────────────────────────────────────────────────────────
+.env
+venv/
+.venv/
+env/
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
